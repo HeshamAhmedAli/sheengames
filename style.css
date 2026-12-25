@@ -106,8 +106,8 @@ video,.scene{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;backg
 @media(max-width:1000px){
  .wrap{width:91%}
  nav{gap:21px}
- .hero{height:48vw}
- .art{background-size:100% 100%,auto 100%;background-position:center,54% top}
+ .hero{height:43vw}
+ .art{background-size:100% 100%,auto 100%;background-position:center,50% top}
  .intro{left:1.5%}
  .intro p{font-size:1.75vw}
  .play{min-height:5.25vw;font-size:1.95vw}
@@ -132,8 +132,8 @@ video,.scene{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;backg
  nav a{height:48px}
  nav a[aria-current]:after{display:none}
  .hero{height:auto;display:flex;align-items:flex-end;flex-direction:column;background:#0437a5}
- .art{height:69vw;bottom:auto;background-image:linear-gradient(transparent 66%,#0437a5 100%),url(assets/getaway.webp);background-size:100% 100%,auto 100%;background-position:center,96% top}
- .intro{position:relative;inset:auto;width:100%;padding:54vw 0 36px;background:linear-gradient(transparent 69vw,#05237c)}
+ .art{height:65vw;bottom:auto;background-image:linear-gradient(transparent 66%,#0437a5 100%),url(assets/getaway.webp);background-size:100% 100%,auto 100%;background-position:center,96% top}
+ .intro{position:relative;inset:auto;width:100%;padding:51vw 0 36px;background:linear-gradient(transparent 65vw,#05237c)}
  h1{width:min(72vw,330px)}
  .intro p{font-size:clamp(16px,4.2vw,20px);margin:8px 0 21px}
  .play{min-height:52px;font-size:20px;padding:0 26px;gap:11px;box-shadow:inset 0 3px #fff58a,0 4px #e98806,0 6px 10px #00115f73}
