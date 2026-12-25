@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 60">
-<g transform="rotate(-10 34 32)">
-<path fill="#ffcc25" d="M5 41 12 20Q16 10 26 11L43 13Q54 11 59 23L65 45C67 54 59 60 51 54L42 45H25L17 52C8 58 1 51 5 41Z"/>
-<path fill="none" stroke="#0a1234" stroke-linecap="round" stroke-width="5.6" d="M17 29H30M23.5 22.5V35.5"/>
-<g fill="#0a1234"><circle cx="43" cy="32" r="3.5"/><circle cx="51" cy="25" r="3.5"/></g>
-</g>
-<path fill="#fff" d="M56 0C58 8 59 10 67 12C59 14 58 16 56 24C54 16 53 14 45 12C53 10 54 8 56 0Z" stroke="#0a1234" stroke-width="2.7" paint-order="stroke"/>
-<path fill="#ffcc25" d="M68 13Q69 19 74 20Q69 21 68 27Q67 21 62 20Q67 19 68 13Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sheen" viewBox="0 0 120 120">
+<g transform="translate(-13.39583 -1.5625) scale(1)"><g transform="rotate(-11 75 62)">
+    <path fill="#ffce30" d="M17 79Q17 40 71 40Q125 40 125 79C125 96 120 104 111 109Q101 115 89 106L82 101Q70 103 58 101L51 106Q39 115 29 109Q17 101 17 79Z"/>
+    <path fill="#091232" d="M41 76Q41 54 80 54Q117 54 117 76Q117 93 79 93Q41 93 41 76Z"/>
+    <g fill="#fff"><rect x="62.8" y="63.96819" width="12.4" height="20.06362" rx="6.2"/><rect x="90.3" y="63.96819" width="12.4" height="20.06362" rx="6.2"/></g>
+    <path fill="#ffce30" d="M38 34 27 17Q25 12 30 14L47 20 51 31ZM57 30 62 6Q63 3 65 3H69Q71 3 72 6L77 30Q66 29 57 30ZM83 31 87 20 104 14Q109 12 107 17L96 34Z"/>
+  </g></g>
+</svg>

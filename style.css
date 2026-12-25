@@ -18,10 +18,8 @@ img{display:block;max-width:100%;height:auto}
 header{background:#091232;position:sticky;top:0;z-index:5;box-shadow:0 2px 0 #83b3ff1c}
 .bar,.foot,.tools,.brand,nav,#lang,.soon,h2,.tourHead,.arrows,.caption,.play{display:flex;align-items:center}
 .bar{height:var(--bar);justify-content:space-between}
-.brand{direction:ltr;gap:7px;line-height:.85;color:#fff}
-.brand img{width:clamp(48px,4vw,70px)}
-.brand span{font:italic 900 clamp(25px,2.1vw,36px)/.87 Speed,sans-serif;letter-spacing:-.03em}
-.brand small{display:block;color:var(--sun);font-size:.57em;letter-spacing:.31em;padding:4px 0 0 2px}
+.brand{flex:none}
+.brand img{width:clamp(136px,11.67vw,196px)}
 nav{height:100%;gap:clamp(27px,3.3vw,60px);position:absolute;left:50%;transform:translateX(-50%)}
 nav a,#lang{font-weight:800;font-size:clamp(15px,1.12vw,20px);white-space:nowrap}
 nav a{position:relative;display:grid;align-items:center;height:100%}
@@ -31,7 +29,7 @@ nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 0;height:4px
 #lang span:lang(ar){font-family:Arab,sans-serif;font-weight:600}
 #menu{display:none}
 .hero{height:42.5vw;position:relative;isolation:isolate;overflow:hidden;background:#0041ba;direction:ltr}
-.art{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#02177166,#00258b36 27%,transparent 44%),url(assets/getaway.webp) center top / 100% 100% no-repeat}
+.art{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#02177166,#00258b36 27%,transparent 44%),url(assets/getaway.webp?v=2) center top / 100% 100% no-repeat}
 .intro{position:absolute;top:0;bottom:1%;width:36%;left:3.2%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
 [dir=rtl] .intro{direction:rtl}
 h1{width:90%;transform:rotate(-4deg);filter:drop-shadow(0 .5vw .1vw #0310405c)}
@@ -120,8 +118,7 @@ video,.scene{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;backg
 @media(max-width:760px){
  :root{--bar:66px}
  .wrap{width:89%}
- .brand img{width:45px}
- .brand span{font-size:23px}
+ .brand img{width:126px}
  .tools{gap:20px}
  #menu{display:block}
  #menu svg{width:25px;height:25px}
