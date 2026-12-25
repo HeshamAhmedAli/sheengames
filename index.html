@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheen Games — Joy Rider</title>
+<meta name="theme-color" content="#091232">
+<meta name="description" content="Meet Joy Rider, a mobile getaway game from Sheen Games. Watch gameplay and explore Cairo, Paris, London and Tokyo. Coming soon to Android.">
+<meta property="og:title" content="Joy Rider · Sheen Games">
+<meta property="og:image" content="https://sheengames.com/assets/getaway.webp">
+<link rel="icon" href="assets/sheen.svg">
+<link rel="preload" href="assets/getaway.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body id="home">
+<header>
+<div class="wrap bar">
+<a class="brand" href="#home" aria-label="Sheen Games"><img src="assets/sheen.svg" width="62" height="50" alt=""><span>SHEEN<small>GAMES</small></span></a>
+<nav id="links">
+<a href="#home" aria-current="location" data-ar="الرئيسية">Home</a>
+<a href="#tour" data-ar="جولة حول العالم">World Tour</a>
+<a href="#studio" data-ar="عن الاستوديو">Studio</a>
+<a href="#support" data-ar="الدعم">Support</a>
+</nav>
+<div class="tools">
+<button id="lang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg><span lang="ar">العربية</span></button>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></div></header>
+<main>
+<section class="hero" aria-label="Joy Rider">
+<div class="art"></div>
+<div class="intro">
+<h1><img src="assets/joy-rider.webp" alt="Joy Rider" width="1536" height="1024" fetchpriority="high"></h1>
+<p><span data-ar="اهرب من الشرطة وبدّل مركبتك">Outrun the cops. Switch rides.</span><br><span data-ar="في مطاردات عبر أربع مدن.">Make your escape across four cities.</span></p>
+<button class="play" id="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 1 8 2.5L21 10Q24 12 21 14L8 21.5Q5 23 5 20Z"/></svg><span data-ar="شاهد أسلوب اللعب">Watch gameplay</span></button>
+<div class="soon"><svg viewBox="0 0 22 24" aria-hidden="true"><path d="M1 1L12 12 1 23ZM3 1l12 7-2 2.6ZM3 23l12-7-2-2.6ZM14 12l2.5-2.8 4 2.1Q22 12 20.5 12.9l-4 2.1Z"/></svg><span data-ar="قريبًا على Google Play">Coming soon to Google Play</span></div>
+</div>
+</section>
+<section class="tour" id="tour">
+<div class="wrap">
+<div class="tourHead"><h2><i></i><span data-ar="جولة حول العالم">World Tour</span></h2>
+<div class="arrows" dir="ltr">
+<button data-slide="-1" aria-label="Previous city"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
+<button data-slide="1" aria-label="Next city"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button>
+</div></div>
+<div class="cities" id="cities">
+<button data-city="0"><img src="assets/cairo.webp" alt=""><span data-ar="القاهرة">Cairo</span></button>
+<button data-city="1"><img src="assets/paris.webp" alt=""><span data-ar="باريس">Paris</span></button>
+<button data-city="2"><img src="assets/london.webp" alt=""><span data-ar="لندن">London</span></button>
+<button data-city="3"><img src="assets/tokyo.jpg" alt=""><span data-ar="طوكيو">Tokyo</span></button>
+</div>
+</div></section>
+<section id="studio">
+<div class="wrap story">
+<div class="profile"><img src="assets/joy-avatar.png" alt="" width="512" height="512" loading="lazy"></div>
+<div><h2><i></i><span data-ar="عن Sheen Games">About Sheen Games</span></h2>
+<p data-ar="نحن استوديو مستقل لألعاب الموبايل. في Joy Rider، لو الشرطة حاصرتك على الكوبري، تقدر تنطّ في النيل وتكمّل هروبك بمركب.">We’re an independent mobile game studio. In Joy Rider, a police roadblock on a bridge gives you a choice. Dodge the patrol cars or dive into the Nile and make your getaway by boat.</p>
+<p data-ar="بنحب نديك طرق مختلفة للحركة، من توك توك في القاهرة لعربية سباق صغيرة في طوكيو.">We love giving players unusual ways to get around, from a tuk-tuk in Cairo to a tiny race car in Tokyo.</p>
+</div>
+</div></section>
+<section id="support">
+<div class="wrap support">
+<div><h2><i></i><span data-ar="دعم اللاعبين">Player support</span></h2>
+<p data-ar="واجهتك مشكلة؟ ابعتلنا نوع جهازك ووصف اللي حصل.">Something went wrong? Tell us your device model and what happened.</p>
+<a class="mail" href="mailto:support@sheengames.com" dir="ltr">support@sheengames.com ↗</a></div>
+<div class="faq">
+<details><summary data-ar="إمتى أقدر ألعب Joy Rider؟">When can I play Joy Rider?</summary><p data-ar="اللعبة لسه قيد التطوير لأجهزة أندرويد. هنضيف رابط Google Play هنا عند الإطلاق.">Joy Rider is in development for Android. The Google Play link will appear here when the game launches.</p></details>
+<details><summary data-ar="هل محتاج حساب للعب؟">Do I need an account?</summary><p data-ar="تقدر تلعب من غير تسجيل دخول. تقدّمك بيتحفظ على جهازك، فمسح بيانات التطبيق ممكن يضيّعه.">You can play without signing in. Your progress is saved on your device, so clearing app storage can erase it.</p></details>
+<details><summary data-ar="إزاي أغيّر اختيارات الإعلانات؟">How can I change my ad preferences?</summary><p data-ar="افتح إعدادات اللعبة واختار «خصوصية الإعلانات» لو الخيار متاح في منطقتك.">Open the game settings and select Ad privacy choices if the option is available in your region.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span dir="ltr">© 2026 Sheen Games</span><a href="privacy/index.html" data-translate-link data-ar="سياسة خصوصية Joy Rider">Joy Rider Privacy Policy</a><a href="#home" data-ar="العودة للأعلى ↑">Back to top ↑</a></div></footer>
+<dialog id="player" aria-labelledby="clip-title">
+<div class="clip-bar"><strong id="clip-title" data-ar="Joy Rider في القاهرة">Joy Rider in Cairo</strong>
+<span dir="ltr">0:20</span><button class="close" aria-label="Close">×</button></div>
+<video controls playsinline preload="none" poster="assets/chase-074.webp" aria-labelledby="clip-title" src="assets/joy-rider-074.mp4"></video>
+</dialog>
+<dialog id="gallery" aria-labelledby="cityName">
+<button class="close" aria-label="Close">×</button>
+<img class="scene" alt="">
+<div class="caption"><div aria-live="polite"><h3 id="cityName"></h3><p id="cityDetail"></p></div>
+<div class="arrows" dir="ltr">
+<button data-step="-1" aria-label="Previous city">‹</button><button data-step="1" aria-label="Next city">›</button>
+</div></div>
+</dialog>
+</body></html>
